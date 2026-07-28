@@ -1,0 +1,6 @@
+{
+  "name": "중졸 검정고시 CBT 모의고사 & GEMINI 선생님",
+  "description": "2026년도 제1회 중학교 졸업학력 검정고시 6과목 CBT 모의고사 및 GEMINI AI 선생님 1:1 학습 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
